@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Salary Calculator</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main class="wrapper">
+    <header>
+      <h1>Monthly Salary Calculator</h1>
+      <p>Breakdown of Earnings, Deductions & Net Pay</p>
+    </header>
+
+    <div class="grid">
+      <div class="input-box">
+        <label for="basic">Basic Salary (₹)</label>
+        <input type="number" id="basic" placeholder="e.g., 30000" />
+      </div>
+
+      <div class="input-box">
+        <label for="hra">HRA (₹)</label>
+        <input type="number" id="hra" placeholder="e.g., 12000" />
+      </div>
+
+      <div class="input-box">
+        <label for="allowance">Other Allowances (₹)</label>
+        <input type="number" id="allowance" placeholder="e.g., 8000" />
+      </div>
+
+      <div class="input-box">
+        <label for="pf">PF & Deductions (₹)</label>
+        <input type="number" id="pf" placeholder="e.g., 3600" />
+      </div>
+    </div>
+
+    <button id="calcSalary">Calculate Net Salary</button>
+
+    <section id="salaryOutput" class="slip hidden"></section>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
