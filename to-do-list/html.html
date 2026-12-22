@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>to-do-list</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="todo-wrapper">
+
+      <!-- Gradient Header -->
+      <div class="header-banner">
+        <h2 class="fw-bold mb-1">My To-Do List</h2>
+        <p class="mb-0 opacity-75">Organize your day, one task at a time!</p>
+      </div>
+
+      <!-- Input Section -->
+      <div class="mb-4">
+        <label for="taskInput" class="form-label fw-semibold text-dark">Task input area</label>
+        <div class="d-flex gap-2">
+          <input type="text" id="taskInput" class="form-control form-control-lg rounded-3 fs-6" placeholder="Enter your task...">
+          <button class="btn btn-purple d-flex align-items-center justify-content-center" id="addBtn" title="Add Task">
+            <i class="bi bi-plus-lg"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Stat Cards -->
+      <div class="row g-3 mb-4">
+        <div class="col-4">
+          <div class="stat-card stat-total">
+            <h3 id="totalTasks" class="fw-bold mb-1">0</h3>
+            <span class="text-muted small fw-medium">Total</span>
+          </div>
+        </div>
+        <div class="col-4">
+          <div class="stat-card stat-completed">
+            <h3 id="completedTasks" class="fw-bold mb-1">0</h3>
+            <span class="text-muted small fw-medium">Completed</span>
+          </div>
+        </div>
+        <div class="col-4">
+          <div class="stat-card stat-pending">
+            <h3 id="pendingTasks" class="fw-bold mb-1">0</h3>
+            <span class="text-muted small fw-medium">Pending</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Task List -->
+      <h6 class="fw-semibold text-dark mb-3">My Tasks</h6>
+      <div id="taskList"></div>
+
+    </div>
+  </div>
+
+  <script src="./javascript.js"></script>
+</body>
+</html>
